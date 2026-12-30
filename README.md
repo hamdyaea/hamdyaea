@@ -78,13 +78,14 @@ As an independent security researcher, I report findings privately to project se
 
 ## Contributions to open-source projects
 
-As of 19 December 2026, these projects have merged my work.
+Selected contributions, including the 19 December 2026 status update and the libEtPan merge on 29 December.
 
 - **Bitcoin Core** merged [#37045](https://github.com/bitcoin/bitcoin/pull/37045), which fixes the documentation check when a repository path contains spaces.
 - **libcdio** has merged [11 of my pull requests](https://github.com/libcdio/libcdio-C/pulls?q=is%3Apr+author%3Ahamdyaea+is%3Amerged). As a project collaborator, I added [Clang Static Analyzer to CI](https://github.com/libcdio/libcdio-C/pull/157), [kept test logs on failure](https://github.com/libcdio/libcdio-C/pull/156) and [preserved const correctness in cd-read](https://github.com/libcdio/libcdio-C/pull/159).
 - **libcoap** merged [#2331](https://github.com/obgm/libcoap/pull/2331) to honor a zero server session limit as unlimited.
+- **libEtPan** merged [#473](https://github.com/dinhvh/libetpan/pull/473) on 29 December 2026, fixing a memory buffer overflow in its plaintext-rendering test helper. AddressSanitizer validation passed all 44 existing fixtures after the fix. Prepared with Codex assistance; this is a test-code fix, not a claimed CVE.
 
-**Open proposals on that date** include [Bitcoin Core #37046](https://github.com/bitcoin/bitcoin/pull/37046) for quoted arguments to external signers and [CPython #162425](https://github.com/python/cpython/pull/162425) for an Unpickler crash. I also submitted changes to [pycapnp](https://github.com/capnproto/pycapnp/pull/412), [libebml #368](https://github.com/Matroska-Org/libebml/pull/368), [libebml #369](https://github.com/Matroska-Org/libebml/pull/369) and [libEtPan](https://github.com/dinhvh/libetpan/pull/473).
+**Open proposals as of 19 December 2026** include [Bitcoin Core #37046](https://github.com/bitcoin/bitcoin/pull/37046) for quoted arguments to external signers and [CPython #162425](https://github.com/python/cpython/pull/162425) for an Unpickler crash. I also submitted changes to [pycapnp](https://github.com/capnproto/pycapnp/pull/412), [libebml #368](https://github.com/Matroska-Org/libebml/pull/368) and [libebml #369](https://github.com/Matroska-Org/libebml/pull/369).
 
 [View my public pull requests in other projects](https://github.com/search?q=is%3Apr+is%3Apublic+author%3Ahamdyaea+-user%3Ahamdyaea&type=pullrequests)
 
